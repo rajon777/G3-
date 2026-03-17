@@ -104,7 +104,8 @@ main{
 /* responsive query */
 @media screen and (max-width: 576px) {
     .navber, 
-    .facts-container{
+    .facts-container,
+    .Features-love{
         flex-direction: column;
         margin: 10px;
     }
@@ -176,10 +177,17 @@ main{
 /* Features-love */
 .Features-love{
     display: flex;
+    gap: 20px;
 }
 .Features-section-title{
     border-left: 2px solid #FF900E;
     padding-left: 10px;
+}
+.Features-card{
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 30px 0px rgba(250, 195, 130, 0.1);
+    border-radius: 10px;
 }
 
 @media screen and (min-width:576px) and (max-width: 992px) {
