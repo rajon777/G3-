@@ -173,6 +173,14 @@ main{
     display: grid;
     grid-template-columns: repeat(5, 1fr);
 }
+/* Features-love */
+.Features-love{
+    display: flex;
+}
+.Features-section-title{
+    border-left: 2px solid #FF900E;
+    padding-left: 10px;
+}
 
 @media screen and (min-width:576px) and (max-width: 992px) {
     .teams{
